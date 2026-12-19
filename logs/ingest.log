@@ -1,0 +1,14 @@
+2026-12-19 10:47:29,737 | INFO | ingest | sheher=baku yazilan_gun=31
+2026-12-19 10:47:29,814 | INFO | ingest | sheher=ganja yazilan_gun=31
+2026-12-19 10:47:29,896 | INFO | ingest | sheher=sumgait yazilan_gun=31
+2026-12-19 10:47:29,983 | INFO | ingest | sheher=shaki yazilan_gun=31
+2026-12-19 10:47:30,061 | INFO | ingest | sheher=lankaran yazilan_gun=31
+2026-12-19 10:47:30,139 | INFO | ingest | sheher=nakhchivan yazilan_gun=31
+2026-12-19 10:47:30,147 | INFO | ingest | INGEST_DONE upserted=186 table_rows=186
+2026-12-19 10:47:46,338 | INFO | ingest | sheher=baku yazilan_gun=31
+2026-12-19 10:47:46,413 | INFO | ingest | sheher=ganja yazilan_gun=31
+2026-12-19 10:47:46,487 | INFO | ingest | sheher=sumgait yazilan_gun=31
+2026-12-19 10:47:46,562 | INFO | ingest | sheher=shaki yazilan_gun=31
+2026-12-19 10:47:46,636 | INFO | ingest | sheher=lankaran yazilan_gun=31
+2026-12-19 10:47:46,708 | INFO | ingest | sheher=nakhchivan yazilan_gun=31
+2026-12-19 10:47:46,715 | INFO | ingest | INGEST_DONE upserted=186 table_rows=186
